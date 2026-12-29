@@ -1,6 +1,6 @@
 ---
 paths:
-  - "**/*.{vue,html,jsx,tsx,svelte,js,ts,mjs,py}"
+  - "**/*.{vue,html,jsx,tsx,svelte,js,ts,mjs,py,php,mdx,cmp,component,page}"
 ---
 
 # No inline styles
